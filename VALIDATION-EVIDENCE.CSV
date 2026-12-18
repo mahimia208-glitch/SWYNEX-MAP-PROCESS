@@ -1,0 +1,4 @@
+Test Case ID,Test Scenario,Expected Result,Observed Result,Status
+T01,Normal valid data,All 24 records should contain required fields,All 24 records checked and required fields were filled,PASS
+T02,Missing or empty value,Empty values should be detected,Empty pH value in TEST-EMPTY record was identified,NOT VERIFIED
+T03,Constraint violation,Invalid values should be detected,Out-of-range pH value should be flagged,NOT TESTED

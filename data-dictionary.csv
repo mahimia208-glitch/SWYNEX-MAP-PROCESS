@@ -1,0 +1,6 @@
+field,example,meaning_or_unit
+batch_id,BATCH-001,Synthetic identifier; preserve as text
+time_hours,19,Time hours; fictional practice value
+temperature_c,22,Temperature c; fictional practice value
+ph,6,Ph; fictional practice value
+relative_yield,94,Relative yield; fictional practice value

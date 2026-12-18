@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,, ALL 24 RECORDS CONTAIN VALUES IN ALL 5 REQUIRED FIELDS ,pass,
+T02,Missing or empty input,,,,
+T03,Constraint violation,,,,
